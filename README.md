@@ -47,6 +47,7 @@ Below is a curated comparison of leading commercial and freemium desktop power u
 | **5** | **[BetterTouchTool](https://folivora.ai/)** | Input Gestures & Window Snapping | macOS 🍏 | **$10.00 standard** (Includes 2 yrs updates) | **45-Day Full-Featured Free Trial** (No perpetual free tier; unrestricted evaluation for 45 days) | **Privately Held / Bootstrapped** (Independent developer folivora.ai) |
 | **6** | **[Dropzone 4](https://aptonic.com/)** | Drag & Drop Actions / Shortcuts | macOS 🍏 | **$1.99 / mo** (Pro Subscription or $35 lifetime) | **Free Base Tier** (Standard grid & file actions; Pro actions have 14-day free trial) | **Privately Held / Bootstrapped** (Independent developer Aptonic) |
 | **7** | **[Magnet](https://magnet.crowdcafe.com/)** | Window Manager & Snapping | macOS 🍏 | **$9.99 one-time** (Mac App Store purchase) | **No Free Tier / No Free Trial** (Paid download only on Mac App Store) | **Privately Held / Bootstrapped** (Independent developer CrowdCafe) |
+| — | **[Klakk](https://tryklakk.com/en/download/#website-mac)** · [Official DMG](https://tryklakk.com/download/klakk.dmg) | Mechanical keyboard sound feedback | macOS 14+ 🍏 (Apple silicon and Intel) | **US$6.99 one-time**, plus applicable tax | **Three-day trial** from first launch | Independent developer. Revenue and valuation undisclosed. |
 
 ---
 
